@@ -1,0 +1,40 @@
+RESULTADO DA CORRIDA
+
+Circuito: Interlagos
+Distância por volta: 4.309 km
+Total de voltas: 5
+
+Classificação final:
+
+1º - Ayrton Senna
+Situação: Concluiu
+Tempo total: 00:07:00
+Velocidade média: 184.54 km/h
+Melhor volta: 01:23
+Velocidade média da melhor volta: 185.33 km/h
+
+2º - Lewis Hamilton
+Situação: Concluiu
+Tempo total: 00:07:03
+Velocidade média: 183.36 km/h
+Melhor volta: 01:24
+Velocidade média da melhor volta: 184.01 km/h
+
+3º - Charles Leclerc
+Situação: Concluiu
+Tempo total: 00:07:05
+Velocidade média: 182.28 km/h
+Melhor volta: 01:24
+Velocidade média da melhor volta: 182.71 km/h
+
+4º - Max Verstappen
+Situação: Abandonou
+Voltas completadas: 3 de 5
+Tempo total: 00:04:18
+Velocidade média: 180.38 km/h
+Melhor volta: 01:25
+Velocidade média da melhor volta: 181.43 km/h
+
+Volta mais rápida da corrida:
+Piloto: Ayrton Senna
+Tempo: 01:23

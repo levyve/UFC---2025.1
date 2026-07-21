@@ -1,0 +1,25 @@
+============================================================
+RELATÓRIO DE VALIDAÇÃO E ANÁLISE DE SUDOKU
+============================================================
+
+Arquivo válido: SIM
+
+Linhas válidas: SIM
+Colunas válidas: SIM
+Blocos 3×3 válidos: SIM
+
+Sudoku completo: NÃO
+Sudoku válido até o momento: SIM
+
+Células vazias:
+(0, 8) (2, 5) (4, 2) (6, 1) (8, 0)
+
+Possibilidades:
+(0, 8): {2}
+(2, 5): {2}
+(4, 2): {6}
+(6, 1): {6}
+(8, 0): {3}
+
+Resultado final: Sudoku incompleto, mas válido
+============================================================
